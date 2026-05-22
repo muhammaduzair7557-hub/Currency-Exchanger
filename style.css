@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    height: 550px;
+    width: 500px;
+    background-color: #D1D5DE;
+    border-radius: 20px;
+    margin-top: 100px;
+}
+
+.amount-input {
+    height: 45px;
+    width: 350px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.581);
+    text-indent: 10px;
+    font-size: 15px;
+}
+
+.dropdown {
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.671);
+    padding: 5px;
+}
+
+.dropdown img {
+    height: 40px;
+    width: 40px;
+}
+
+.dropdown select {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.select:hover {
+    transform: scale(1.02);
+}
+
+button {
+    height: 40px;
+    width: 120px;
+    border-radius: 8px;
+    border: none;
+    background-color: #837569;
+    color: white;
+    cursor: pointer;
+}
+
+.result {
+    text-align: center;
+    margin-top: 50px;
+    font-weight: bold;
+    color: green;
+}
+
+.amount-label {
+    text-align: start;
+    margin-top: 40px;
+    margin-left: 80px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.currency-title {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.convert-button {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.currency-selector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 40px;
+}
+
+.currency-selector p {
+    text-align: center;
+    font-weight: bold;
+}
+
+select option {
+    background-color: #837569;
+    color: white;
+    cursor: pointer;
+}
+
+.amount-input-container {
+    text-align: center;
+}
+
+button:hover {
+    background-color: #554c44;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
